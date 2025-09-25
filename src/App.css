@@ -1,0 +1,169 @@
+/* === Global HACKER style === */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f0f0f;
+  font-family: 'Courier New', monospace;
+  color: #00ff00;
+}
+
+.box {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: rgba(0, 255, 0, 0.05);
+  padding: 2rem;
+  border: 1px solid #00ff00;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #00ff00;
+  transition: all 0.3s ease-in-out;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #00ff00;
+  text-shadow: 0 0 4px #00ff00;
+  margin-bottom: 1rem;
+}
+
+p {
+  margin: 0.5rem 0;
+}
+
+input,
+select,
+button {
+  background-color: #000000;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+  padding: 0.6rem;
+  font-family: inherit;
+  font-size: 1rem;
+  width: 100%;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  border-radius: 3px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  box-shadow: 0 0 5px #00ff00;
+}
+
+button:hover {
+  background-color: #00ff00;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quiz button {
+  display: block;
+  margin: 0.4rem 0;
+}
+
+/* === GUESS section === */
+.guess {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px dashed #00ff00;
+  background-color: rgba(0, 255, 0, 0.03);
+}
+
+.guess select,
+.guess button {
+  margin-top: 0.5rem;
+}
+
+/* Raqib parolini topish variantlari */
+.guess label {
+  display: block;
+  padding: 0.5rem 1rem;
+  border: 1px solid #00ff00;
+  margin-top: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: rgba(0, 255, 0, 0.03);
+  transition: all 0.2s ease-in-out;
+}
+
+.guess input[type="radio"] {
+  accent-color: #00ff00;
+  margin-right: 0.5rem;
+  transform: scale(1.2);
+}
+
+.guess label:hover {
+  background-color: rgba(0, 255, 0, 0.08);
+  box-shadow: 0 0 5px #00ff00;
+}
+
+.guess input[type="radio"]:checked+span {
+  font-weight: bold;
+  color: #00ff00;
+  text-shadow: 0 0 3px #00ff00;
+}
+
+/* === Feedback: correct / wrong === */
+.correct {
+  background-color: rgba(0, 255, 0, 0.1) !important;
+}
+
+.wrong {
+  background-color: rgba(255, 0, 0, 0.1) !important;
+}
+
+.bg-correct {
+  background-color: #003300 !important; /* Yashil fon */
+}
+
+.bg-wrong {
+  background-color: #330000 !important; /* Qizil fon */
+}
+
+
+/* === Admin Panel === */
+.admin table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+  color: #00ff00;
+}
+
+.admin th,
+.admin td {
+  border: 1px solid #00ff00;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.admin button {
+  width: auto;
+  margin-top: 1rem;
+}
+
+/* === Responsive === */
+@media screen and (max-width: 600px) {
+  .box {
+    padding: 1rem;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 0.9rem;
+  }
+
+  .admin table,
+  .admin th,
+  .admin td {
+    font-size: 0.8rem;
+  }
+}
